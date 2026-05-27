@@ -1,0 +1,64 @@
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover; /* Isso faz a imagem se adaptar */
+}
+.flor {
+    color: #d8a7b6;
+}
+.hero {
+    color: #d8a7b6;
+}
+.contato {
+    color: #d8a7b6;
+}
+.mx-auto {
+    color: #d8a7b6;
+}
+.carrosel {
+    color: #d8a7b6;
+}
+.aviso {
+    color: #d8a7b6;
+}
+.fechar {
+    color: #d8a7b6;
+}
+.botao {
+    color: #d8a7b6;
+}
+.btn-primary {
+    background-color: #ca8e9f;
+    border-color: #ca8e9f;
+}
+.btn-lg{
+    background-color: #ca8e9f;
+    border-color: #ca8e9f;
+}
+btn-lg:hover{
+    background-color: #ca8e9f !important;
+    border-color: #ca8e9f !important;
+}
+.btn-primary:hover{
+    background-color: #a16a79 !important;
+    border-color: #a16a79 !important;
+}
+.btn-dark {
+    background-color: #583640;
+    border-color: #583640;
+}
+.btn-dark:hover{
+    background-color: #3d2a30;
+    border-color: #3d2a30;
+}
+.btn-secondary{
+    background-color: #ca8e9f;
+    border-color: #ca8e9f;
+}
+.text-secondary {
+    background-color: #ca8e9f;
+    border-color: #ca8e9f;
+}
+.border-warning {
+    background-color: #d8a7b6;
+}
